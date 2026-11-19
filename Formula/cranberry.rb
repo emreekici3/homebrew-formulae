@@ -1,19 +1,19 @@
 class Cranberry < Formula
   desc "BSP tiling window manager for macOS"
   homepage "https://github.com/emreekici3/cranberry"
-  version "0.6.3"
+  version "0.6.4"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/emreekici3/cranberry/releases/download/v0.6.3/cranberry-aarch64-apple-darwin.tar.gz"
-    sha256 "25fe4fa6abeb5030cf3f055460cab3ebe46dbc2a3633034d01f367a099ef6a24"
+    url "https://github.com/emreekici3/cranberry/releases/download/v0.6.4/cranberry-aarch64-apple-darwin.tar.gz"
+    sha256 "91dc20c2d06a5df057be7c604f1b600fae820510e43ed98b1649701211126af2"
   end
 
   on_intel do
-    url "https://github.com/emreekici3/cranberry/releases/download/v0.6.3/cranberry-x86_64-apple-darwin.tar.gz"
-    sha256 "a129deaa6918458750a5827bf0586881a49f668d6e2d61ec1b9cdc2fe8a829a1"
+    url "https://github.com/emreekici3/cranberry/releases/download/v0.6.4/cranberry-x86_64-apple-darwin.tar.gz"
+    sha256 "e3f979f4707ed0a81dd10aab0e896958dfee5c401a66ef742a2867ae0a5f3e24"
   end
 
   def install
